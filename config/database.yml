@@ -1,0 +1,20 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  port: 5433
+
+development:
+  <<: *default
+  database: app_confeitaria_development
+
+test:
+  <<: *default
+  database: app_confeitaria_test
+
+production:
+  <<: *default
+  database: app_confeitaria_production
+  username: app_confeitaria
+  password: <%= ENV['APP_CONFEITARIA_DATABASE_PASSWORD'] %>
+

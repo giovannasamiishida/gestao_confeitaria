@@ -1,0 +1,45 @@
+pt-BR:
+  activerecord:
+    attributes:
+      sale:
+        product_name: "Nome do produto"
+        quantity: "Quantidade"
+        unit_price: "Valor unitário"
+        client_name: "Nome"
+        client_phone: "Telefone"
+        delivery_date: "Data da entrega"
+        pickup_or_delivery: "Retirada ou Entrega"
+        order_status: "Status do pedido"
+        payment_method: "Método de pagamento"
+        paid: "Status do pagamento"
+        event_type: "Tipo de evento"
+        observation: "Observação"
+    errors:
+      models:
+        sale:
+          attributes:
+            product_name:
+              blank: "não pode ficar em branco"
+            quantity:
+              blank: "não pode ficar em branco"
+              greater_than: "deve ser maior que zero"
+            unit_price:
+              blank: "não pode ficar em branco"
+              greater_than: "deve ser maior que zero"
+            client_name:
+              blank: "não pode ficar em branco"
+            client_phone:
+              blank: "não pode ficar em branco"
+            delivery_date:
+              blank: "não pode ficar em branco"
+            pickup_or_delivery:
+              blank: "não pode ficar em branco"
+              inclusion: "deve ser 'retirada' ou 'entrega'"
+            order_status:
+              blank: "não pode ficar em branco"
+            payment_method:
+              blank: "não pode ficar em branco"
+            paid:
+              inclusion: "deve ser verdadeiro ou falso"
+
+
